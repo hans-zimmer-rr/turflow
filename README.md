@@ -118,3 +118,7 @@ Let's build Turflow together!
 
 A formal open-source license is planned. See the Community commitment section above. 
 Yet to be Published
+
+## Notes
+
+When in doubt, reach out to Aseem Sharma
